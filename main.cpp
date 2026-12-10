@@ -84,13 +84,18 @@ int calculateDirectionTraffic(Road roads[], int direction)
     return total;
 }
 
-int calculateRemainingTraffic(Road roads[])
+int calculateRemainingTraffic(Road* roadPtr)
 {
     int total = 0;
 
     for (int direction = 0; direction < DIRECTIONS; direction++)
     {
-        total += calculateDirectionTraffic(roads, direction);
+        Road* currentRoad = roadPtr + direction;
+
+        for (int lane = 0; lane < LANES; lane++)
+        {
+            total += currentRoad->vehicles[lane];
+        }
     }
 
     return total;
