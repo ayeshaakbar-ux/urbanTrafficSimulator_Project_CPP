@@ -2,6 +2,8 @@
 #include <string>
 #include <limits>
 #include <iomanip>
+#include <fstream>
+#include <sstream>
 #include <algorithm>
 using namespace std;
 
@@ -979,16 +981,44 @@ int main()
         cout << "\nChecking blocked lanes for newly available space...\n";
         processAllLaneDiversions(roads, transferredThisRound);
 
-        displayReport(
-            roads,
-            arrivals,
-            cleared,
-            previousQueue,
-            northSouthTime,
-            eastWestTime,
-            roundNumber,
-            transferredThisRound,
-            emergency);
+        // Capture the report
+ostringstream reportBuffer;
+
+streambuf* originalCoutBuffer = cout.rdbuf();
+cout.rdbuf(reportBuffer.rdbuf());
+
+displayReport(
+    roads,
+    arrivals,
+    cleared,
+    previousQueue,
+    northSouthTime,
+    eastWestTime,
+    roundNumber,
+    transferredThisRound,
+    emergency);
+
+// Restore normal console output
+cout.rdbuf(originalCoutBuffer);
+
+// Display the report on screen
+string reportText = reportBuffer.str();
+cout << reportText;
+
+// Save the report into a text file
+ofstream reportFile("traffic_report.txt", ios::app);
+
+if (reportFile.is_open())
+{
+    reportFile << reportText;
+    reportFile.close();
+
+    cout << "\nReport successfully saved to traffic_report.txt\n";
+}
+else
+{
+    cout << "\nError: Unable to open the report file.\n";
+}
 
         continueChoice = getValidNumber(
             "\nRun another simulation round? (1 = Yes, 0 = No): ", 0, 1);

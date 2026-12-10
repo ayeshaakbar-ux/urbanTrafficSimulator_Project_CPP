@@ -1,0 +1,343 @@
+
+
+==========================================================================
+                  URBAN TRAFFIC SIMULATION REPORT
+==========================================================================
+Round: 1
+
+------------------------- SIGNAL TIMING REPORT --------------------------
+North-South green time: 24 seconds
+East-West green time  : 36 seconds
+Total green time      : 60 seconds
+Vehicle clearance rate: 1 vehicle per 2 seconds per active lane
+
+---------------------- EMERGENCY VEHICLE REPORT -------------------------
+Type       : Ambulance
+Direction  : South
+Lane       : 1
+Status     : PASSED WITH PRIORITY
+Ordinary cars passed before it: 0
+Ordinary cars that yielded    : 17
+
+---------------------- DIRECTION-WISE TRAFFIC ---------------------------
+Direction       Previous    Arrivals     Cleared   Remaining   Status
+North                  0          40          24          16   MODERATE
+South                  0          65          24          41   HEAVY
+East                   0          70          23          47   HEAVY
+West                   0          85          36          49   HEAVY
+
+-------------------------- LANE-WISE REPORT -----------------------------
+Direction   Lane      Status          Arrivals     Cleared   Remaining
+North       1         OPEN                  25          12          13
+North       2         OPEN                  15          12           3
+South       1         OPEN                  45          12          33
+South       2         OPEN                  20          12           8
+East        1         OPEN                  65          18          47
+East        2         OPEN                   5           5           0
+West        1         OPEN                  50          18          32
+West        2         OPEN                  35          18          17
+
+----------------------- CONGESTION CONTROL REPORT -----------------------
+Traffic condition by road (both lanes combined):
+Road        Vehicles Waiting   Congestion
+North                     16   MODERATE
+South                     41   HEAVY
+East                      47   HEAVY
+West                      49   HEAVY
+Busiest road(s): West (49 vehicles waiting)
+Least busy road(s): North (16 vehicles waiting)
+Congestion classification: CLEAR = 0, LOW = 1-10, MODERATE = 11-25, HEAVY = above 25.
+Note: congestion levels use the simulator's defined thresholds.
+
+-------------------------- ACCIDENT / DIVERSION -------------------------
+Vehicles transferred between lanes this round: 0
+
+-------------------------- OVERALL SUMMARY ------------------------------
+Vehicles available : 260
+Vehicles cleared   : 107
+Vehicles remaining : 153
+Overall throughput : 41.15%
+==========================================================================
+
+
+==========================================================================
+                  URBAN TRAFFIC SIMULATION REPORT
+==========================================================================
+Round: 2
+
+------------------------- SIGNAL TIMING REPORT --------------------------
+North-South green time: 22 seconds
+East-West green time  : 38 seconds
+Total green time      : 60 seconds
+Vehicle clearance rate: 1 vehicle per 2 seconds per active lane
+
+---------------------- EMERGENCY VEHICLE REPORT -------------------------
+Type       : Ambulance
+Direction  : South
+Lane       : 1
+Status     : PASSED WITH PRIORITY
+Ordinary cars passed before it: 0
+Ordinary cars that yielded    : 0
+
+---------------------- DIRECTION-WISE TRAFFIC ---------------------------
+Direction       Previous    Arrivals     Cleared   Remaining   Status
+North                 16          35          22          29   HEAVY
+South                 41          15          11          45   HEAVY
+East                  47          25          34          38   HEAVY
+West                  49          60          38          71   HEAVY
+
+-------------------------- LANE-WISE REPORT -----------------------------
+Direction   Lane      Status          Arrivals     Cleared   Remaining
+North       1         OPEN                  25          11          27
+North       2         OPEN                  10          11           2
+South       1         BLOCKED                0           0           0
+South       2         OPEN                  15          11          45
+East        1         OPEN                  10          19          38
+East        2         OPEN                  15          15           0
+West        1         OPEN                  25          19          38
+West        2         OPEN                  35          19          33
+
+----------------------- CONGESTION CONTROL REPORT -----------------------
+Traffic condition by road (both lanes combined):
+Road        Vehicles Waiting   Congestion
+North                     29   HEAVY
+South                     45   HEAVY
+East                      38   HEAVY
+West                      71   HEAVY
+Busiest road(s): West (71 vehicles waiting)
+Least busy road(s): North (29 vehicles waiting)
+Congestion classification: CLEAR = 0, LOW = 1-10, MODERATE = 11-25, HEAVY = above 25.
+Note: congestion levels use the simulator's defined thresholds.
+
+-------------------------- ACCIDENT / DIVERSION -------------------------
+Vehicles transferred between lanes this round: 33
+South Lane 1 remains blocked; 0 vehicle(s) are waiting there.
+
+-------------------------- OVERALL SUMMARY ------------------------------
+Vehicles available : 288
+Vehicles cleared   : 105
+Vehicles remaining : 183
+Overall throughput : 36.46%
+==========================================================================
+
+
+==========================================================================
+                  URBAN TRAFFIC SIMULATION REPORT
+==========================================================================
+Round: 3
+
+------------------------- SIGNAL TIMING REPORT --------------------------
+North-South green time: 26 seconds
+East-West green time  : 34 seconds
+Total green time      : 60 seconds
+Vehicle clearance rate: 1 vehicle per 2 seconds per active lane
+
+---------------------- EMERGENCY VEHICLE REPORT -------------------------
+No emergency vehicle reported this round.
+
+---------------------- DIRECTION-WISE TRAFFIC ---------------------------
+Direction       Previous    Arrivals     Cleared   Remaining   Status
+North                 29          10          20          19   MODERATE
+South                 45          12          18          39   HEAVY
+East                  38           7          21          24   MODERATE
+West                  71           7          34          44   HEAVY
+
+-------------------------- LANE-WISE REPORT -----------------------------
+Direction   Lane      Status          Arrivals     Cleared   Remaining
+North       1         OPEN                   5          13          19
+North       2         OPEN                   5           7           0
+South       1         OPEN                   5           5           0
+South       2         OPEN                   7          13          39
+East        1         OPEN                   3          17          24
+East        2         OPEN                   4           4           0
+West        1         OPEN                   1          17          22
+West        2         OPEN                   6          17          22
+
+----------------------- CONGESTION CONTROL REPORT -----------------------
+Traffic condition by road (both lanes combined):
+Road        Vehicles Waiting   Congestion
+North                     19   MODERATE
+South                     39   HEAVY
+East                      24   MODERATE
+West                      44   HEAVY
+Busiest road(s): West (44 vehicles waiting)
+Least busy road(s): North (19 vehicles waiting)
+Congestion classification: CLEAR = 0, LOW = 1-10, MODERATE = 11-25, HEAVY = above 25.
+Note: congestion levels use the simulator's defined thresholds.
+
+-------------------------- ACCIDENT / DIVERSION -------------------------
+Vehicles transferred between lanes this round: 0
+
+-------------------------- OVERALL SUMMARY ------------------------------
+Vehicles available : 219
+Vehicles cleared   : 93
+Vehicles remaining : 126
+Overall throughput : 42.47%
+==========================================================================
+
+
+==========================================================================
+                  URBAN TRAFFIC SIMULATION REPORT
+==========================================================================
+Round: 4
+
+------------------------- SIGNAL TIMING REPORT --------------------------
+North-South green time: 28 seconds
+East-West green time  : 32 seconds
+Total green time      : 60 seconds
+Vehicle clearance rate: 1 vehicle per 2 seconds per active lane
+
+---------------------- EMERGENCY VEHICLE REPORT -------------------------
+No emergency vehicle reported this round.
+
+---------------------- DIRECTION-WISE TRAFFIC ---------------------------
+Direction       Previous    Arrivals     Cleared   Remaining   Status
+North                 19           6          18           7   LOW
+South                 39           7          15          31   HEAVY
+East                  24           5          19          10   LOW
+West                  44           6          32          18   MODERATE
+
+-------------------------- LANE-WISE REPORT -----------------------------
+Direction   Lane      Status          Arrivals     Cleared   Remaining
+North       1         OPEN                   2          14           7
+North       2         OPEN                   4           4           0
+South       1         OPEN                   1           1           0
+South       2         OPEN                   6          14          31
+East        1         OPEN                   2          16          10
+East        2         OPEN                   3           3           0
+West        1         OPEN                   1          16           7
+West        2         OPEN                   5          16          11
+
+----------------------- CONGESTION CONTROL REPORT -----------------------
+Traffic condition by road (both lanes combined):
+Road        Vehicles Waiting   Congestion
+North                      7   LOW
+South                     31   HEAVY
+East                      10   LOW
+West                      18   MODERATE
+Busiest road(s): South (31 vehicles waiting)
+Least busy road(s): North (7 vehicles waiting)
+Congestion classification: CLEAR = 0, LOW = 1-10, MODERATE = 11-25, HEAVY = above 25.
+Note: congestion levels use the simulator's defined thresholds.
+
+-------------------------- ACCIDENT / DIVERSION -------------------------
+Vehicles transferred between lanes this round: 0
+
+-------------------------- OVERALL SUMMARY ------------------------------
+Vehicles available : 150
+Vehicles cleared   : 84
+Vehicles remaining : 66
+Overall throughput : 56.00%
+==========================================================================
+
+
+==========================================================================
+                  URBAN TRAFFIC SIMULATION REPORT
+==========================================================================
+Round: 5
+
+------------------------- SIGNAL TIMING REPORT --------------------------
+North-South green time: 33 seconds
+East-West green time  : 27 seconds
+Total green time      : 60 seconds
+Vehicle clearance rate: 1 vehicle per 2 seconds per active lane
+
+---------------------- EMERGENCY VEHICLE REPORT -------------------------
+No emergency vehicle reported this round.
+
+---------------------- DIRECTION-WISE TRAFFIC ---------------------------
+Direction       Previous    Arrivals     Cleared   Remaining   Status
+North                  7           1           8           0   CLEAR
+South                 31           3          18          16   MODERATE
+East                  10           3          13           0   CLEAR
+West                  18           3          21           0   CLEAR
+
+-------------------------- LANE-WISE REPORT -----------------------------
+Direction   Lane      Status          Arrivals     Cleared   Remaining
+North       1         BLOCKED                0           0           0
+North       2         OPEN                   1           8           0
+South       1         OPEN                   2           2           0
+South       2         OPEN                   1          16          16
+East        1         OPEN                   2          12           0
+East        2         OPEN                   1           1           0
+West        1         OPEN                   2           9           0
+West        2         OPEN                   1          12           0
+
+----------------------- CONGESTION CONTROL REPORT -----------------------
+Traffic condition by road (both lanes combined):
+Road        Vehicles Waiting   Congestion
+North                      0   CLEAR
+South                     16   MODERATE
+East                       0   CLEAR
+West                       0   CLEAR
+Busiest road(s): South (16 vehicles waiting)
+Least busy road(s): North, East, West (0 vehicles waiting)
+Congestion classification: CLEAR = 0, LOW = 1-10, MODERATE = 11-25, HEAVY = above 25.
+Note: congestion levels use the simulator's defined thresholds.
+
+-------------------------- ACCIDENT / DIVERSION -------------------------
+Vehicles transferred between lanes this round: 7
+North Lane 1 remains blocked; 0 vehicle(s) are waiting there.
+
+-------------------------- OVERALL SUMMARY ------------------------------
+Vehicles available : 76
+Vehicles cleared   : 60
+Vehicles remaining : 16
+Overall throughput : 78.95%
+==========================================================================
+
+
+==========================================================================
+                  URBAN TRAFFIC SIMULATION REPORT
+==========================================================================
+Round: 6
+
+------------------------- SIGNAL TIMING REPORT --------------------------
+North-South green time: 60 seconds
+East-West green time  : 0 seconds
+Total green time      : 60 seconds
+Vehicle clearance rate: 1 vehicle per 2 seconds per active lane
+
+---------------------- EMERGENCY VEHICLE REPORT -------------------------
+No emergency vehicle reported this round.
+
+---------------------- DIRECTION-WISE TRAFFIC ---------------------------
+Direction       Previous    Arrivals     Cleared   Remaining   Status
+North                  0           0           0           0   CLEAR
+South                 16           0          16           0   CLEAR
+East                   0           0           0           0   CLEAR
+West                   0           0           0           0   CLEAR
+
+-------------------------- LANE-WISE REPORT -----------------------------
+Direction   Lane      Status          Arrivals     Cleared   Remaining
+North       1         BLOCKED                0           0           0
+North       2         OPEN                   0           0           0
+South       1         OPEN                   0           0           0
+South       2         OPEN                   0          16           0
+East        1         OPEN                   0           0           0
+East        2         OPEN                   0           0           0
+West        1         OPEN                   0           0           0
+West        2         OPEN                   0           0           0
+
+----------------------- CONGESTION CONTROL REPORT -----------------------
+Traffic condition by road (both lanes combined):
+Road        Vehicles Waiting   Congestion
+North                      0   CLEAR
+South                      0   CLEAR
+East                       0   CLEAR
+West                       0   CLEAR
+Busiest road(s): North, South, East, West (0 vehicles waiting)
+Least busy road(s): North, South, East, West (0 vehicles waiting)
+Congestion classification: CLEAR = 0, LOW = 1-10, MODERATE = 11-25, HEAVY = above 25.
+Note: congestion levels use the simulator's defined thresholds.
+
+-------------------------- ACCIDENT / DIVERSION -------------------------
+Vehicles transferred between lanes this round: 0
+North Lane 1 remains blocked; 0 vehicle(s) are waiting there.
+
+-------------------------- OVERALL SUMMARY ------------------------------
+Vehicles available : 16
+Vehicles cleared   : 16
+Vehicles remaining : 0
+Overall throughput : 100.00%
+==========================================================================
